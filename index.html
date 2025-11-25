@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho Shopee</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .cart-section {
+            margin-bottom: 10px;
+        }
+        button {
+            margin-right: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Carrinho Shopee</h1>
+
+    <div id="cart-container">
+        <div class="cart-section">
+            <h3>Items:</h3>
+            <ul id="cart-items"></ul>
+        </div>
+
+        <div class="cart-section">
+            <p>Total: <span id="cart-total">0</span></p>
+            <p>Discount: <span id="cart-discount">0</span></p>
+            <p>Shipping: <span id="cart-shipping">0</span></p>
+            <p>Insurance: <span id="cart-insurance">0</span></p>
+            <p><strong>Final Price: <span id="cart-final-price">0</span></strong></p>
+        </div>
+
+        <div class="cart-section">
+            <button id="cart-add-button">Add Item</button>
+            <button id="cart-delete-button">Delete Item</button>
+            <button id="cart-display-button">Display Cart</button>
+        </div>
+    </div>
+
+    <script type="module" src="src/index.js"></script>
+</body>
+</html>
